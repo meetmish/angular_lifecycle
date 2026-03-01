@@ -1,0 +1,9 @@
+.info-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #ffeb3b;
+  border: 1px solid #fbc02d;
+  border-radius: 4px;
+  font-size: 0.9em;
+  color: #333;
+}

@@ -1,0 +1,11 @@
+<div class="product-card">
+  <h3>Product Details</h3>
+  <p><strong>Name:</strong> {{ name }}</p>
+  <p #priceTag><strong>Price:</strong> ${{ price }}</p>
+
+  <div class="projected-content-section">
+    <h4>Projected Content Area:</h4>
+    <!-- THIS IS WHERE CONTENT FROM THE PARENT (DASHBOARD) IS PROJECTED -->
+    <ng-content></ng-content>
+  </div>
+</div>

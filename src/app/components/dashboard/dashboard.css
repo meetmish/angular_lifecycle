@@ -1,0 +1,40 @@
+.dashboard-container {
+  border: 2px solid #333;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  background-color: #2196f3;
+  color: white;
+  border-radius: 4px;
+  transition: opacity 0.3s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.monitor-area {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 4px;
+}
+
+.empty-state {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #eee;
+  text-align: center;
+}

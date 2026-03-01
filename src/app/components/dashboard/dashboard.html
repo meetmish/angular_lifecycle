@@ -1,0 +1,24 @@
+<div class="dashboard-container">
+  <h2>Monitoring Dashboard</h2>
+  <div class="controls">
+    <button (click)="updatePrice()">Update Price (+50)</button>
+    <button (click)="updateName()">Update Name</button>
+    <button (click)="toggleProduct()" [style.background-color]="showProduct() ? '#ff4d4d' : '#4caf50'">
+      {{ showProduct() ? 'Destroy Product Component' : 'Re-create Product Component' }}
+    </button>
+  </div>
+
+  <div class="monitor-area" *ngIf="showProduct()">
+    <!-- PASSING STATE DOWN TO CHILD VIA @INPUTS -->
+    <app-product-display [name]="productName()" [price]="productPrice()">
+      
+      <!-- PROJECTED CONTENT: To demonstrate ngAfterContentInit -->
+      <app-content-info [info]="'This is extra details provided by Dashboard component.'"></app-content-info>
+
+    </app-product-display>
+  </div>
+  
+  <div *ngIf="!showProduct()" class="empty-state">
+    <p>Child component has been destroyed. Check the console for logs!</p>
+  </div>
+</div>
